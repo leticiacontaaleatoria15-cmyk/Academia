@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a história, a estrutura, a equipe e os planos da Academia Corpo & Força.">
+  <title>Sobre a Academia — Corpo &amp; Força</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-grafite fixed-top" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logo.svg" alt="Logotipo da Academia Corpo &amp; Força" width="40" height="40">
+          Corpo &amp; Força
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                aria-expanded="false" aria-label="Abrir e fechar o menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="sobre.html">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#modalidades">Modalidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+          </ul>
+          <a class="btn btn-destaque ms-lg-3" href="contato.html">Matricule-se</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-5">
+
+    <!-- ============ APRESENTAÇÃO ============ -->
+    <section class="py-5" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <h1 id="titulo-sobre">Uma academia feita para a vizinhança</h1>
+            <p class="lead">
+              A Corpo &amp; Força nasceu em 2014, numa sala de 120 m² com quatro esteiras e
+              muita vontade. Hoje ocupa um galpão de 900 m², com estrutura completa para
+              musculação, aulas coletivas e treino funcional.
+            </p>
+            <p>
+              Nossa proposta é simples: treinar sério, sem intimidar quem está começando.
+              Cada aluno recebe uma avaliação física, um plano de treino e reavaliações
+              periódicas — e os professores estão no salão para corrigir a execução, não
+              apenas para preencher a ficha.
+            </p>
+          </div>
+          <div class="col-12 col-lg-5">
+            <img src="img/sobre-fachada.svg" class="img-fluid rounded-sombra"
+                 alt="Fachada da Academia Corpo & Força, com entrada de vidro e letreiro">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPE ============ -->
+    <section class="py-5 bg-cinza" aria-labelledby="titulo-equipe">
+      <div class="container">
+        <h2 id="titulo-equipe" class="text-center mb-5">Quem cuida do seu treino</h2>
+        <div class="row g-4 justify-content-center">
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico text-center">
+              <img src="img/equipe-ana.svg" class="card-img-top" alt="Retrato ilustrado da professora Ana Ribeiro">
+              <div class="card-body">
+                <h3 class="card-title h5">Ana Ribeiro</h3>
+                <p class="text-secondary mb-2">Coordenadora técnica</p>
+                <p class="card-text">Educação física pela USP, especialista em treino de força e reabilitação.</p>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico text-center">
+              <img src="img/equipe-bruno.svg" class="card-img-top" alt="Retrato ilustrado do professor Bruno Sales">
+              <div class="card-body">
+                <h3 class="card-title h5">Bruno Sales</h3>
+                <p class="text-secondary mb-2">Treino funcional</p>
+                <p class="card-text">Especialista em condicionamento físico e treinos em grupo.</p>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico text-center">
+              <img src="img/equipe-carla.svg" class="card-img-top" alt="Retrato ilustrado da nutricionista Carla Nunes">
+              <div class="card-body">
+                <h3 class="card-title h5">Carla Nunes</h3>
+                <p class="text-secondary mb-2">Nutrição (opcional)</p>
+                <p class="card-text">Acompanhamento nutricional para alunos que buscam mudança corporal.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TABELA DE HORÁRIOS E PLANOS ============ -->
+    <section class="py-5" aria-labelledby="titulo-horarios">
+      <div class="container">
+        <h2 id="titulo-horarios" class="mb-2">Planos e horários</h2>
+        <p class="text-secondary mb-4">
+          O plano completo dá acesso a todas as modalidades. Aulas coletivas com horário fixo.
+        </p>
+
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle tabela-planos">
+            <caption>Planos, valores mensais e horários das aulas coletivas da Academia Corpo &amp; Força.</caption>
+            <thead class="table-dark">
+              <tr>
+                <th scope="col">Modalidade</th>
+                <th scope="col">Dias</th>
+                <th scope="col">Horário</th>
+                <th scope="col">Mensalidade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Musculação</th>
+                <td>Segunda a sábado</td>
+                <td>6h às 23h</td>
+                <td>R$ 89,90</td>
+              </tr>
+              <tr>
+                <th scope="row">Treino funcional</th>
+                <td>Terça e quinta</td>
+                <td>19h às 19h45</td>
+                <td>R$ 119,90</td>
+              </tr>
+              <tr>
+                <th scope="row">Spinning</th>
+                <td>Segunda, quarta e sexta</td>
+                <td>18h às 18h45</td>
+                <td>R$ 109,90</td>
+              </tr>
+              <tr>
+                <th scope="row">Dança</th>
+                <td>Quarta e sexta</td>
+                <td>20h às 20h45</td>
+                <td>R$ 99,90</td>
+              </tr>
+              <tr>
+                <th scope="row">Alongamento e yoga</th>
+                <td>Sábado</td>
+                <td>9h às 10h</td>
+                <td>R$ 79,90</td>
+              </tr>
+              <!-- Mesclagem em coluna: o plano completo vale para todas as modalidades -->
+              <tr class="table-warning">
+                <th scope="row">Plano completo <span class="badge bg-dark">mais escolhido</span></th>
+                <td colspan="2">Todas as modalidades acima, com acesso livre no horário de funcionamento</td>
+                <td>R$ 159,90</td>
+              </tr>
+              <!-- Mesclagem em coluna: diferença entre os planos contratuais -->
+              <tr>
+                <th scope="row" rowspan="3">Contratação</th>
+                <td>Mensal</td>
+                <td rowspan="3" class="text-center">Sem fidelidade</td>
+                <td>+ matrícula R$ 60,00</td>
+              </tr>
+              <tr>
+                <td>Trimestral</td>
+                <td>+ matrícula R$ 60,00</td>
+              </tr>
+              <tr>
+                <td>Anual</td>
+                <td>isento de matrícula</td>
+              </tr>
+              <!-- Mesclagem em linha: agradecimento/cortesia -->
+              <tr>
+                <th scope="row">Convênios</th>
+                <td colspan="3">Empresas parceiras do bairro têm 15% de desconto no plano completo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VÍDEO INSTITUCIONAL ============ -->
+    <section class="py-5 bg-cinza" aria-labelledby="titulo-video">
+      <div class="container">
+        <h2 id="titulo-video" class="mb-3">Conheça o espaço por dentro</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-7">
+            <!-- Vídeo local: sem autoplay com som, com controles e legendas -->
+            <video class="video-institucional w-100 rounded-sombra" controls preload="metadata"
+                   poster="img/estrutura.svg" width="800" height="450">
+              <source src="midia/video-treino.mp4" type="video/mp4">
+              <track kind="captions" src="midia/video-treino.vtt" srclang="pt" label="Português" default>
+              Seu navegador não consegue reproduzir este vídeo.
+              <a href="midia/video-treino.mp4">Baixe o vídeo institucional (MP4)</a>.
+            </video>
+          </div>
+          <div class="col-12 col-lg-5">
+            <h3 class="h5">Trilha sonora dos treinos</h3>
+            <p>Escute a playlist que toca nas aulas coletivas durante a semana.</p>
+            <!-- Áudio local: sem autoplay -->
+            <audio class="audio-treino w-100" controls preload="none">
+              <source src="midia/trilha-treino.mp3" type="audio/mpeg">
+              Seu navegador não consegue reproduzir este áudio.
+            </audio>
+            <p class="small text-secondary mt-3">
+              Vídeo e áudio: acervo próprio do cliente. Créditos no rodapé.
+            </p>
+            <a href="contato.html" class="btn btn-acao btn-lg mt-2">Agendar minha visita</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-grafite text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Academia Corpo &amp; Força</h2>
+          <p class="mb-1">Rua das Palmeiras, 245 — Centro</p>
+          <p class="mb-1">Telefone: (11) 4002-8922</p>
+          <p class="mb-0"><a class="link-claro" href="mailto:contato@corpoeforca.com.br">contato@corpoeforca.com.br</a></p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Navegação</h2>
+          <ul class="list-unstyled">
+            <li><a class="link-claro" href="index.html">Início</a></li>
+            <li><a class="link-claro" href="sobre.html">Sobre a academia</a></li>
+            <li><a class="link-claro" href="contato.html">Contato e matrícula</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Redes e créditos</h2>
+          <p class="mb-1"><a class="link-claro" href="https://unsplash.com/pt-br" target="_blank" rel="noopener">Unsplash — banco de imagens livre</a></p>
+          <p class="mb-0 small text-secondary">Imagens e vídeos: acervo próprio do cliente e bancos livres (Pexels/Unsplash).</p>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center small mb-0">&copy; 2026 Academia Corpo &amp; Força — site desenvolvido pela CANES Digital Solutions.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academia Corpo & Força: musculação, treino funcional e aulas coletivas. Primeira aula grátis.">
+  <title>Academia Corpo &amp; Força — Sua melhor versão começa aqui</title>
+
+  <!-- Bootstrap 5 pelo CDN oficial -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <!-- CSS próprio sempre depois do Bootstrap -->
+  <link href="css/estilo.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ CABEÇALHO E NAVEGAÇÃO ============ -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-grafite fixed-top" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logo.svg" alt="Logotipo da Academia Corpo &amp; Força" width="40" height="40">
+          Corpo &amp; Força
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                aria-expanded="false" aria-label="Abrir e fechar o menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#modalidades">Modalidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+          </ul>
+          <a class="btn btn-destaque ms-lg-3" href="contato.html">Matricule-se</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ CAROUSEL (componente interativo) ============ -->
+    <section aria-labelledby="titulo-banners" class="mt-5 pt-5">
+      <h2 id="titulo-banners" class="visually-hidden">Destaques da academia</h2>
+      <div id="carouselBanners" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselBanners" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselBanners" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselBanners" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/hero-1.jpg" class="d-block w-100" alt="Área de musculação da academia, com equipamentos modernos">
+            <div class="carousel-caption">
+              <h3>Treine com acompanhamento de verdade</h3>
+              <p>Avaliação física e plano individual para o seu objetivo.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/hero-2.jpg" class="d-block w-100" alt="Sala de aulas coletivas com alunos em treino funcional">
+            <div class="carousel-caption">
+              <h3>Mais de 20 aulas coletivas por semana</h3>
+              <p>Funcional, spinning, dança e alongamento em vários horários.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/hero-3.jpg" class="d-block w-100" alt="Aluno sendo orientado por instrutor durante exercício">
+            <div class="carousel-caption">
+              <h3>Sua primeira aula é grátis</h3>
+              <p>Agende uma visita, conheça a estrutura e treine sem compromisso.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselBanners" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Slide anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselBanners" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Próximo slide</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ APRESENTAÇÃO ============ -->
+    <section class="py-5" aria-labelledby="titulo-boas-vindas">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-6">
+            <h1 id="titulo-boas-vindas">Academia Corpo &amp; Força</h1>
+            <p class="lead">
+              Há 12 anos no bairro, unimos estrutura completa, professores formados e
+              planos que cabem no bolso. Aqui você treina com quem acompanha a sua evolução.
+            </p>
+            <p>
+              São mais de 60 equipamentos, sala de aulas coletivas, espaço funcional e
+              acompanhamento nutricional opcional. Venha fazer uma aula experimental
+              gratuita — <a href="index.html#modalidades">veja as modalidades abaixo</a>.
+            </p>
+            <a href="contato.html" class="btn btn-acao btn-lg mt-2">Quero minha aula grátis</a>
+          </div>
+          <div class="col-12 col-lg-6">
+            <img src="img/estrutura.svg" class="img-fluid rounded-sombra"
+                 alt="Vista ampla da área de treino da academia">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PILARES ============ -->
+    <section class="py-4 bg-cinza" aria-labelledby="titulo-pilares">
+      <div class="container">
+        <h2 id="titulo-pilares" class="text-center mb-4">Por que treinar com a gente</h2>
+        <div class="row g-4 text-center">
+          <article class="col-12 col-md-6 col-lg-4">
+            <img src="img/pilar-professores.svg" class="img-fluid icone mb-3" alt="">
+            <h3 class="h5">Professores formados</h3>
+            <p>Equipe de educação física com especialização em treino de força e reabilitação.</p>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <img src="img/pilar-horarios.svg" class="img-fluid icone mb-3" alt="">
+            <h3 class="h5">Horários flexíveis</h3>
+            <p>Aberto de segunda a sábado, das 6h às 23h, para encaixar na sua rotina.</p>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <img src="img/pilar-planos.svg" class="img-fluid icone mb-3" alt="">
+            <h3 class="h5">Planos sem multa</h3>
+            <p>Sem taxa de matrícula escondida e sem multa para cancelar quando precisar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MODALIDADES (CARDS) ============ -->
+    <section id="modalidades" class="py-5" aria-labelledby="titulo-modalidades">
+      <div class="container">
+        <h2 id="titulo-modalidades" class="text-center mb-2">Nossas modalidades</h2>
+        <p class="text-center text-secondary mb-5">Escolha o que combina com seu objetivo — todas incluídas no plano completo.</p>
+        <div class="row g-4">
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico">
+              <img src="img/modalidade-musculação.jpg" class="card-img-top" alt="Sala de musculação com halteres e máquinas">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Musculação</h3>
+                <p class="card-text">Treino individual com ficha personalizada e reavaliação a cada 8 semanas.</p>
+                <a href="contato.html" class="btn btn-acao mt-auto">Quero este plano</a>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico">
+              <img src="img/modalidade-funcional.jpg" class="card-img-top" alt="Aula de treino funcional com kettlebells e cordas">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Treino funcional</h3>
+                <p class="card-text">Treinos em grupo de 45 minutos, focados em condicionamento e mobilidade.</p>
+                <a href="contato.html" class="btn btn-acao mt-auto">Quero este plano</a>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico">
+              <img src="img/modalidade-spinning.jpg" class="card-img-top" alt="Sala de spinning com bicicletas ergométricas enfileiradas">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Spinning</h3>
+                <p class="card-text">Aulas com música ao vivo e monitoramento de frequência cardíaca na sala.</p>
+                <a href="contato.html" class="btn btn-acao mt-auto">Quero este plano</a>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico">
+              <img src="img/modalidade-danca.jpg" class="card-img-top" alt="Aula de dança com espelhos na sala">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Dança</h3>
+                <p class="card-text">Ritmos latinos e fit dance para quem quer se movimentar sem pensar em série.</p>
+                <a href="contato.html" class="btn btn-acao mt-auto">Quero este plano</a>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico">
+              <img src="img/modalidade-alongamento.jpg" class="card-img-top" alt="Sala tranquila com tatames para aula de alongamento">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Alongamento e yoga</h3>
+                <p class="card-text">Aulas suaves para aliviar tensões, melhorar a postura e dormir melhor.</p>
+                <a href="contato.html" class="btn btn-acao mt-auto">Quero este plano</a>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 card-servico">
+              <img src="img/modalidade-personal.jpg" class="card-img-top" alt="Personal trainer orientando aluna com prancheta">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Personal trainer</h3>
+                <p class="card-text">Atendimento exclusivo, com treino e metas montados só para você.</p>
+                <a href="contato.html" class="btn btn-acao mt-auto">Quero este plano</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA DE DESTAQUE ============ -->
+    <section class="faixa-destaque py-5 text-center" aria-labelledby="titulo-destaque">
+      <div class="container">
+        <h2 id="titulo-destaque" class="h3">Primeira aula grátis e sem compromisso</h2>
+        <p class="mb-4">Traga um amigo e os dois treinam de graça no primeiro dia.</p>
+        <a href="contato.html" class="btn btn-claro btn-lg">Agendar aula experimental</a>
+      </div>
+    </section>
+
+    <!-- ============ DÚVIDAS FREQUENTES (ACCORDION) ============ -->
+    <section class="py-5" aria-labelledby="titulo-duvidas">
+      <div class="container">
+        <h2 id="titulo-duvidas" class="mb-4">Dúvidas frequentes</h2>
+        <div class="accordion" id="accordionDuvidas">
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="cabeca-1">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#resposta-1" aria-expanded="true" aria-controls="resposta-1">
+                Preciso ter experiência para começar?
+              </button>
+            </h3>
+            <div id="resposta-1" class="accordion-collapse collapse show" aria-labelledby="cabeca-1" data-bs-parent="#accordionDuvidas">
+              <div class="accordion-body">
+                Não. Na primeira visita um professor faz a avaliação física e monta um treino
+                inicial de acordo com o seu condicionamento.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="cabeca-2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#resposta-2" aria-expanded="false" aria-controls="resposta-2">
+                Existe taxa de matrícula?
+              </button>
+            </h3>
+            <div id="resposta-2" class="accordion-collapse collapse" aria-labelledby="cabeca-2" data-bs-parent="#accordionDuvidas">
+              <div class="accordion-body">
+                No plano anual não há matrícula. Nos planos mensal e trimestral, a matrícula
+                é cobrada uma única vez, no valor de R$ 60,00.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="cabeca-3">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#resposta-3" aria-expanded="false" aria-controls="resposta-3">
+                Posso cancelar quando quiser?
+              </button>
+            </h3>
+            <div id="resposta-3" class="accordion-collapse collapse" aria-labelledby="cabeca-3" data-bs-parent="#accordionDuvidas">
+              <div class="accordion-body">
+                Sim. O cancelamento é feito na recepção, sem multa, com 30 dias de aviso
+                no plano anual.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="cabeca-4">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                      data-bs-target="#resposta-4" aria-expanded="false" aria-controls="resposta-4">
+                Há estacionamento e vestiário?
+              </button>
+            </h3>
+            <div id="resposta-4" class="accordion-collapse collapse" aria-labelledby="cabeca-4" data-bs-parent="#accordionDuvidas">
+              <div class="accordion-body">
+                Sim: estacionamento gratuito para alunos, vestiários com chuveiro quente e
+                armários com cadeado mediante locação.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="bg-grafite text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Academia Corpo &amp; Força</h2>
+          <p class="mb-1">Rua Do Centro, 245 — Nova Iguaçu</p>
+          <p class="mb-1">Telefone: (21) 99999-9999</p>
+          <p class="mb-0"><a class="link-claro" href="mailto:contato@corpoeforca.com.br">contato@corpoeforca.com.br</a></p>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Navegação</h2>
+          <ul class="list-unstyled">
+            <li><a class="link-claro" href="index.html">Início</a></li>
+            <li><a class="link-claro" href="sobre.html">Sobre a academia</a></li>
+            <li><a class="link-claro" href="contato.html">Contato e matrícula</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h2 class="h5">Redes e créditos</h2>
+          <p class="mb-1"><a class="link-claro" href="https://www.pexels.com/pt-br/" target="_blank" rel="noopener">Pexels — banco de imagens livre</a></p>
+          <p class="mb-0 small text-secondary">Imagens e vídeos: acervo próprio do cliente e bancos livres (Pexels/Unsplash). Todos os direitos reservados.</p>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center small mb-0">&copy; 2026 Academia Corpo &amp; Força — site desenvolvido pela CANES Digital Solutions.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
